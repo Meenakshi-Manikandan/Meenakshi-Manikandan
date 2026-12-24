@@ -1,39 +1,32 @@
-
 # Hi, I'm Meenakshi Manikandan 👋
 
-### Data Analyst | Excel | SQL | Power BI | Tableau | Python
+### Junior Data Analyst | Excel | Power BI | SQL | Tableau | Python
 
-I am a B.Com Computer Application graduate with a Diploma in Data Analytics.
+📍 Kochi, Kerala, India
 
-I enjoy working with data, exploring insights, creating dashboards, and learning new technologies.
+I am a BCom Computer Application graduate with a completed Diploma in Data Analytics. I enjoy working with data, exploring insights, creating dashboards, and learning new technologies.
+
+I am open to Junior Data Analyst, MIS and BI roles in Kerala and work-from-home opportunities.
 
 ## 🛠️ Technical Skills
 
 - **Excel:** Data Cleaning, Pivot Tables, Power Query, Dashboards
-- **SQL:** Queries, Joins, Subqueries, Window Functions
-- **Power BI:** Data Visualization, DAX, Power Query, Dashboards
-- **Tableau:** Data Visualization and Interactive Dashboards
-- **Python:** Pandas, NumPy, Matplotlib, Seaborn
+- **Power BI:** Data Modelling, DAX, Interactive Dashboards
+- **SQL:** Queries, Joins, Subqueries, Aggregations
+- **Tableau:** Data Visualisation, Dashboards, Insights
+- **Python:** Pandas, NumPy, Matplotlib, Data Cleaning, EDA
 
-## 📊 Projects
+## 📂 Projects
 
-I have completed hands-on Data Analytics projects using:
-
-- Excel
-- Power BI
-- SQL
-- Tableau
-- Python
+- [Netflix Data Analysis (Python)](https://github.com/Meenakshi-Manikandan/Netflix-Data-Analysis) — Netflix data analysis using Python, Pandas and data visualisation.
+- [HR Analytics (Python)](https://github.com/Meenakshi-Manikandan/HR-Analytics-Python) — HR analytics project using Python.
 
 ## 🎓 Education
 
-- B.Com Computer Application
-- Diploma in Data Analytics – Edure Kochi
+- BCom Computer Application
+- Diploma in Data Analytics (completed)
 
 ## 📫 Connect with Me
 
-- **LinkedIn:** [Meenakshi Manikandan](https://www.linkedin.com/in/meenakshi-manikandan-687b9332a/)
-
----
-
-⭐ Thank you for visiting my GitHub profile!
+- LinkedIn: https://www.linkedin.com/in/meenakshi-manikandan-687b9332a
+- GitHub: https://github.com/Meenakshi-Manikandan
