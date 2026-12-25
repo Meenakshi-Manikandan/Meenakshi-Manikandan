@@ -26,6 +26,10 @@ I am open to Junior Data Analyst, MIS and BI roles in Kerala and work-from-home 
 - [Pokemon Data Analysis (Excel)](https://github.com/Meenakshi-Manikandan/Pokemon-Data-Analysis-Excel) — Excel analysis of a Pokemon dataset (generations 1-6) with battle statistics by type and legendary status.
 - [Supermarket Sales Analysis (Excel)](https://github.com/Meenakshi-Manikandan/Supermarket-Sales-Analysis-Excel) — Excel pivot-table analysis of supermarket sales by city and product line, with average ratings.
 - [Bank Report Summary (SQL)](https://github.com/Meenakshi-Manikandan/Bank-Report-Summary-SQL) — SQL bank balance summary from deposit and withdrawal transactions using CASE and GROUP BY.
+- [Average Selling Price (SQL)](https://github.com/Meenakshi-Manikandan/Average-Selling-Price-SQL) — SQL average selling price per product using AVG and GROUP BY.
+- [Market Analysis (SQL)](https://github.com/Meenakshi-Manikandan/Market-Analysis-SQL) — SQL revenue analysis by product and customer using SUM and GROUP BY.
+- [Product Sales Analysis (SQL)](https://github.com/Meenakshi-Manikandan/Product-Sales-Analysis-SQL) — SQL total revenue per product using LEFT JOIN and GROUP BY.
+- [Top Performing Ads (SQL)](https://github.com/Meenakshi-Manikandan/Top-Performing-Ads-SQL) — SQL ad ranking by click-through rate.
 
 ## 🎓 Education
 
