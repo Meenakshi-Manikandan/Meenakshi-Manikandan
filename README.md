@@ -21,6 +21,8 @@ I am open to Junior Data Analyst, MIS and BI roles in Kerala and work-from-home 
 - [Netflix Data Analysis (Python)](https://github.com/Meenakshi-Manikandan/Netflix-Data-Analysis) — Netflix data analysis using Python, Pandas and data visualisation.
 - [HR Analytics (Python)](https://github.com/Meenakshi-Manikandan/HR-Analytics-Python) — HR analytics project using Python.
 - [Car Data Analysis (Excel)](https://github.com/Meenakshi-Manikandan/Car-Data-Analysis-Excel) — Excel analysis of a used-vehicle price dataset (301 records) with summary calculations.
+- [Student Record System (SQL)](https://github.com/Meenakshi-Manikandan/Student-Record-System-SQL) — SQL student record system with student details, grades and attendance tables, JOIN, UPDATE and DELETE operations.
+- [Employee Analysis (SQL)](https://github.com/Meenakshi-Manikandan/Employee-Analysis-SQL) — SQL employee salary analysis across departments using JOIN, GROUP BY and HAVING.
 
 ## 🎓 Education
 
